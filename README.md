@@ -2,28 +2,28 @@
 
 [English](README.en.md) | 简体中文
 
-这里收集了 X 上创作者自称用 **Nano Banana 2.1**（API id `gemini-nano-banana-2.1`，Google Flow 上有时显示代号 `beluga`）做出的图像案例。**仅收录同时具备预览图与作者公开提示词**的作品，去重筛选后共 **35 个案例**，分 5 类。每条都署名并链接到原帖。
+这里收集了 X 上创作者自称用 **Nano Banana 2.1**（API id `gemini-nano-banana-2.1`，Google Flow 上有时显示代号 `beluga`）做出的图像案例。**仅收录同时具备预览图与作者公开提示词**的作品，去重筛选后共 **43 个案例**，分 5 类。每条都署名并链接到原帖。
 
 **[🌐 打开在线画廊：按分类筛选、搜索、一键复制提示词 →](https://xianyu110.github.io/awesome-nano-banana-2.1/)**
 
 <table>
   <tr>
     <td width="25%" align="center"><a href="https://x.com/chetaslua/status/2107213481200292077"><img src="https://pbs.twimg.com/media/HT5TESIbgAAeU4t.jpg" width="200" alt="最爱电影从结尾到开头：拼贴画首测"></a><br><sub>最爱电影从结尾到开头：拼贴画首测 · @chetaslua</sub></td>
-    <td width="25%" align="center"><a href="https://x.com/HarshithLucky3/status/2107215302320947424"><img src="https://pbs.twimg.com/media/HT5VJG-aoAACHaC.jpg" width="200" alt="三只半人马后空翻：Flow 首测"></a><br><sub>三只半人马后空翻：Flow 首测 · @HarshithLucky3</sub></td>
-    <td width="25%" align="center"><a href="https://x.com/rovvmut_/status/2107691827323392159"><img src="https://pbs.twimg.com/media/HUAGifZbEAA3bQx.jpg" width="200" alt="明暗对照法电影感特写人像"></a><br><sub>明暗对照法电影感特写人像 · @rovvmut_</sub></td>
+    <td width="25%" align="center"><a href="https://x.com/ChillaiKalan__/status/2109123213351632977"><img src="https://pbs.twimg.com/media/HUUcV6QaQAA04oJ.jpg" width="200" alt="森林绿卫衣几何插画风时尚全身"></a><br><sub>森林绿卫衣几何插画风时尚全身 · @ChillaiKalan__</sub></td>
+    <td width="25%" align="center"><a href="https://x.com/Emmma___0/status/2109146295252459682"><img src="https://pbs.twimg.com/media/HUUxXPHaEAAz-jz.jpg" width="200" alt="铂金短发：钴蓝圆环建筑时装大片"></a><br><sub>铂金短发：钴蓝圆环建筑时装大片 · @Emmma___0</sub></td>
     <td width="25%" align="center"><a href="https://x.com/ZaraIrahh/status/2107705937012142393"><img src="https://pbs.twimg.com/media/HUARS5SasAAi6h-.jpg" width="200" alt="扶桑花丛中的胶片风人像（含负面提示）"></a><br><sub>扶桑花丛中的胶片风人像（含负面提示） · @ZaraIrahh</sub></td>
   </tr>
   <tr>
-    <td width="25%" align="center"><a href="https://x.com/MahiraEhan/status/2107702956258685009"><img src="https://pbs.twimg.com/media/HUAQZrha8AAHZkI.jpg" width="200" alt="夜间 iPhone 闪光：扎高马尾的抓拍瞬间"></a><br><sub>夜间 iPhone 闪光：扎高马尾的抓拍瞬间 · @MahiraEhan</sub></td>
-    <td width="25%" align="center"><a href="https://x.com/ChillaiKalan__/status/2107688620081738000"><img src="https://pbs.twimg.com/media/HUADftiacAAhdpF.jpg" width="200" alt="黑白舷窗构图：混凝土楼梯间人像"></a><br><sub>黑白舷窗构图：混凝土楼梯间人像 · @ChillaiKalan__</sub></td>
-    <td width="25%" align="center"><a href="https://x.com/weiinberg/status/2107694579764113701"><img src="https://pbs.twimg.com/media/HUAI3J4bwAAf8Ma.jpg" width="200" alt="iPhone 直出：冷帽墨镜白羽绒服"></a><br><sub>iPhone 直出：冷帽墨镜白羽绒服 · @weiinberg</sub></td>
+    <td width="25%" align="center"><a href="https://x.com/Emmma___0/status/2108777847800426542"><img src="https://pbs.twimg.com/media/HUPiPJLbsAAKQ1l.jpg" width="200" alt="半脸肖像 + 竖直姓名字母拼贴"></a><br><sub>半脸肖像 + 竖直姓名字母拼贴 · @Emmma___0</sub></td>
+    <td width="25%" align="center"><a href="https://x.com/alicekpop_ai/status/2108924882805514375"><img src="https://pbs.twimg.com/media/HURn6L_acAADaAj.jpg" width="200" alt="TWICE 娜琏健身棚拍（作者回复全文）"></a><br><sub>TWICE 娜琏健身棚拍（作者回复全文） · @alicekpop_ai</sub></td>
+    <td width="25%" align="center"><a href="https://x.com/aimikoda/status/2108682052665290854"><img src="https://pbs.twimg.com/media/HUOLB2OWEAAi4VR.jpg" width="200" alt="报纸碎片拼贴复刻原图"></a><br><sub>报纸碎片拼贴复刻原图 · @aimikoda</sub></td>
     <td width="25%" align="center"><a href="https://x.com/SahilPanhotra/status/2107505017905467481"><img src="https://pbs.twimg.com/media/HT9cNzUbYAAMF4c.jpg" width="200" alt="生日前想要 MacBook：结果给你一根香蕉"></a><br><sub>生日前想要 MacBook：结果给你一根香蕉 · @SahilPanhotra</sub></td>
   </tr>
   <tr>
     <td width="25%" align="center"><a href="https://x.com/Tomw852/status/2108357829153132776"><img src="https://pbs.twimg.com/media/HUJjk5AWgAAs7hI.jpg" width="200" alt="Flow 日常生活写真：日系胶片青春系列"></a><br><sub>Flow 日常生活写真：日系胶片青春系列 · @Tomw852</sub></td>
-    <td width="25%" align="center"><a href="https://x.com/Gdgtify/status/2108231697171169618"><img src="https://pbs.twimg.com/media/HUEqVhHW0AABTR7.jpg" width="200" alt="2×2 剪影错觉网格：线条形变显形"></a><br><sub>2×2 剪影错觉网格：线条形变显形 · @Gdgtify</sub></td>
+    <td width="25%" align="center"><a href="https://x.com/TheVirtualMuse/status/2108762311251116034"><img src="https://pbs.twimg.com/media/HUPUIOWbcAAkKmC.jpg" width="200" alt="1990s 复古咖啡馆鱼眼镜面自拍"></a><br><sub>1990s 复古咖啡馆鱼眼镜面自拍 · @TheVirtualMuse</sub></td>
     <td width="25%" align="center"><a href="https://x.com/asheem01/status/2108210959504265596"><img src="https://pbs.twimg.com/media/HUHerl3XUAAmggs.jpg" width="200" alt="树干上的浣熊：Pro / 2.0 / 2.1 同 prompt"></a><br><sub>树干上的浣熊：Pro / 2.0 / 2.1 同 prompt · @asheem01</sub></td>
-    <td width="25%" align="center"><a href="https://x.com/BernieCheuinbf/status/2108198584231358468"><img src="https://pbs.twimg.com/media/HUHS_mCbEAApMrK.jpg" width="200" alt="陶艺老人工作室：vs GPT Image 2.5"></a><br><sub>陶艺老人工作室：vs GPT Image 2.5 · @BernieCheuinbf</sub></td>
+    <td width="25%" align="center"><a href="https://x.com/TheVirtualMuse/status/2109224903732089215"><img src="https://pbs.twimg.com/media/HUV4zPHacAAEGrC.jpg" width="200" alt="赤陶背景：巨型花束奢华时装肖像"></a><br><sub>赤陶背景：巨型花束奢华时装肖像 · @TheVirtualMuse</sub></td>
   </tr>
 </table>
 
@@ -34,7 +34,7 @@
 - 只收**创作者本人发布的原帖**；明显搬运不收。
 - 帖子里**明确写了 Nano Banana 2.1**（或 `gemini-nano-banana-2.1` / Flow `beluga`）。不要与 [awesome-nanobananapro-prompts](https://github.com/xianyu110/awesome-nanobananapro-prompts)（Pro）混淆。
 - **必须同时有封面预览图 + 非空公开提示词**（正文或作者回复中可查）；缺一不收。
-- 封面优先使用 `pbs.twimg.com` 公开媒体 URL。互动数为整理时快照（2026-10-09 21:07 (UTC+8)）。
+- 封面优先使用 `pbs.twimg.com` 公开媒体 URL。互动数为整理时快照（2026-10-12 12:00 (UTC+8)）。
 
 ## 模型速览
 
@@ -68,7 +68,7 @@
 <a id="portrait"></a>
 ## 人像 / 角色
 
-13 个作品 · [在线画廊查看](https://xianyu110.github.io/awesome-nano-banana-2.1/?cat=portrait)
+18 个作品 · [在线画廊查看](https://xianyu110.github.io/awesome-nano-banana-2.1/?cat=portrait)
 
 | 预览 | 作品 | 模型 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -85,10 +85,15 @@
 | <a href="https://x.com/Tomw852/status/2108357829153132776"><img src="https://pbs.twimg.com/media/HUJjk5AWgAAs7hI.jpg" width="160" alt="Flow 日常生活写真：日系胶片青春系列"></a> | [Flow 日常生活写真：日系胶片青春系列](https://x.com/Tomw852/status/2108357829153132776) | Nano Banana 2.1 | [@Tomw852](https://x.com/Tomw852) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108357829153132776) |
 | <a href="https://x.com/nb28511/status/2108345567810338821"><img src="https://pbs.twimg.com/media/HUJZGgSbUAAmvp8.jpg" width="160" alt="极致美妆微距特写（作者回复 1/2+2/2）"></a> | [极致美妆微距特写（作者回复 1/2+2/2）](https://x.com/nb28511/status/2108345567810338821) | Nano Banana 2.1 | [@nb28511](https://x.com/nb28511) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108345567810338821) |
 | <a href="https://x.com/hardik_lut83675/status/2108332864999661910"><img src="https://pbs.twimg.com/media/HT91x6RWcAA48iD.jpg" width="160" alt="俯拍街头时尚：JSON + negative"></a> | [俯拍街头时尚：JSON + negative](https://x.com/hardik_lut83675/status/2108332864999661910) | Nano Banana 2.1 | [@hardik_lut83675](https://x.com/hardik_lut83675) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108332864999661910) |
+| <a href="https://x.com/ChillaiKalan__/status/2109123213351632977"><img src="https://pbs.twimg.com/media/HUUcV6QaQAA04oJ.jpg" width="160" alt="森林绿卫衣几何插画风时尚全身"></a> | [森林绿卫衣几何插画风时尚全身](https://x.com/ChillaiKalan__/status/2109123213351632977) | Nano Banana 2.1 | [@ChillaiKalan__](https://x.com/ChillaiKalan__) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109123213351632977) |
+| <a href="https://x.com/Emmma___0/status/2109146295252459682"><img src="https://pbs.twimg.com/media/HUUxXPHaEAAz-jz.jpg" width="160" alt="铂金短发：钴蓝圆环建筑时装大片"></a> | [铂金短发：钴蓝圆环建筑时装大片](https://x.com/Emmma___0/status/2109146295252459682) | Nano Banana 2.1 | [@Emmma___0](https://x.com/Emmma___0) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109146295252459682) |
+| <a href="https://x.com/alicekpop_ai/status/2108924882805514375"><img src="https://pbs.twimg.com/media/HURn6L_acAADaAj.jpg" width="160" alt="TWICE 娜琏健身棚拍（作者回复全文）"></a> | [TWICE 娜琏健身棚拍（作者回复全文）](https://x.com/alicekpop_ai/status/2108924882805514375) | Nano Banana 2.1 | [@alicekpop_ai](https://x.com/alicekpop_ai) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108924882805514375) |
+| <a href="https://x.com/TheVirtualMuse/status/2108762311251116034"><img src="https://pbs.twimg.com/media/HUPUIOWbcAAkKmC.jpg" width="160" alt="1990s 复古咖啡馆鱼眼镜面自拍"></a> | [1990s 复古咖啡馆鱼眼镜面自拍](https://x.com/TheVirtualMuse/status/2108762311251116034) | Nano Banana 2.1 | [@TheVirtualMuse](https://x.com/TheVirtualMuse) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108762311251116034) |
+| <a href="https://x.com/TheVirtualMuse/status/2109224903732089215"><img src="https://pbs.twimg.com/media/HUV4zPHacAAEGrC.jpg" width="160" alt="赤陶背景：巨型花束奢华时装肖像"></a> | [赤陶背景：巨型花束奢华时装肖像](https://x.com/TheVirtualMuse/status/2109224903732089215) | Nano Banana 2.1 | [@TheVirtualMuse](https://x.com/TheVirtualMuse) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109224903732089215) |
 <a id="text-design"></a>
 ## 文字设计 / 海报
 
-6 个作品 · [在线画廊查看](https://xianyu110.github.io/awesome-nano-banana-2.1/?cat=text-design)
+7 个作品 · [在线画廊查看](https://xianyu110.github.io/awesome-nano-banana-2.1/?cat=text-design)
 
 | 预览 | 作品 | 模型 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -98,10 +103,11 @@
 | <a href="https://x.com/EvoLinkAi/status/2107659940936483064"><img src="https://pbs.twimg.com/media/HT_piF0WgAA0V2k.jpg" width="160" alt="小悪魔リリィ：SFC 游戏海报"></a> | [小悪魔リリィ：SFC 游戏海报](https://x.com/EvoLinkAi/status/2107659940936483064) | Nano Banana 2.1 | [@EvoLinkAi](https://x.com/EvoLinkAi) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107659940936483064) |
 | <a href="https://x.com/EvoLinkAi/status/2107692301518540985"><img src="https://pbs.twimg.com/media/HUAG5ZTWIAAport.jpg" width="160" alt="把 “Nano Banana” 写进叶片天然缝隙"></a> | [把 “Nano Banana” 写进叶片天然缝隙](https://x.com/EvoLinkAi/status/2107692301518540985) | Nano Banana 2.1 | [@EvoLinkAi](https://x.com/EvoLinkAi) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107692301518540985) |
 | <a href="https://x.com/ProofOfVibe_HQ/status/2107808924871389588"><img src="https://pbs.twimg.com/media/HUBu8e5bAAA0Lyq.jpg" width="160" alt="极简 × 极繁：瑞士画廊海报与机械拆解"></a> | [极简 × 极繁：瑞士画廊海报与机械拆解](https://x.com/ProofOfVibe_HQ/status/2107808924871389588) | Nano Banana 2.1 | [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107808924871389588) |
+| <a href="https://x.com/Emmma___0/status/2108777847800426542"><img src="https://pbs.twimg.com/media/HUPiPJLbsAAKQ1l.jpg" width="160" alt="半脸肖像 + 竖直姓名字母拼贴"></a> | [半脸肖像 + 竖直姓名字母拼贴](https://x.com/Emmma___0/status/2108777847800426542) | Nano Banana 2.1 | [@Emmma___0](https://x.com/Emmma___0) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108777847800426542) |
 <a id="other"></a>
 ## 其他（首测 / 发布 / 趣味）
 
-8 个作品 · [在线画廊查看](https://xianyu110.github.io/awesome-nano-banana-2.1/?cat=other)
+10 个作品 · [在线画廊查看](https://xianyu110.github.io/awesome-nano-banana-2.1/?cat=other)
 
 | 预览 | 作品 | 模型 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -113,6 +119,8 @@
 | <a href="https://x.com/heathergreen/status/2107954121550750088"><img src="https://pbs.twimg.com/media/HT-il-wXMAAbvXw.jpg" width="160" alt="大脚怪与小黄鸟：森林绘本暖光"></a> | [大脚怪与小黄鸟：森林绘本暖光](https://x.com/heathergreen/status/2107954121550750088) | Nano Banana 2.1 | [@heathergreen](https://x.com/heathergreen) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107954121550750088) |
 | <a href="https://x.com/nonameoasis/status/2108234166114341071"><img src="https://pbs.twimg.com/media/HUHzrtLWcAAOxnq.jpg" width="160" alt="80 年代金发女巫：35mm 奇幻电影场次"></a> | [80 年代金发女巫：35mm 奇幻电影场次](https://x.com/nonameoasis/status/2108234166114341071) | Nano Banana 2.1 | [@nonameoasis](https://x.com/nonameoasis) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108234166114341071) |
 | <a href="https://x.com/Gdgtify/status/2108231697171169618"><img src="https://pbs.twimg.com/media/HUEqVhHW0AABTR7.jpg" width="160" alt="2×2 剪影错觉网格：线条形变显形"></a> | [2×2 剪影错觉网格：线条形变显形](https://x.com/Gdgtify/status/2108231697171169618) | Nano Banana 2.1 | [@Gdgtify](https://x.com/Gdgtify) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108231697171169618) |
+| <a href="https://x.com/aimikoda/status/2108682052665290854"><img src="https://pbs.twimg.com/media/HUOLB2OWEAAi4VR.jpg" width="160" alt="报纸碎片拼贴复刻原图"></a> | [报纸碎片拼贴复刻原图](https://x.com/aimikoda/status/2108682052665290854) | Nano Banana 2.1 | [@aimikoda](https://x.com/aimikoda) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108682052665290854) |
+| <a href="https://x.com/im_shahid7/status/2109289268107776324"><img src="https://pbs.twimg.com/media/HUWzZbdbkAA7WGS.jpg" width="160" alt="草原落日：牛仔骑马与镀金积云"></a> | [草原落日：牛仔骑马与镀金积云](https://x.com/im_shahid7/status/2109289268107776324) | Nano Banana 2.1 | [@im_shahid7](https://x.com/im_shahid7) | [复制提示词](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109289268107776324) |
 ## 数据
 
 全部条目在 [`cases.json`](cases.json)，在线画廊直接读取。字段含：`id`、`category`、`model`、中英文标题、简介、作者与原帖、发布时间（UTC+8）、点赞 / 浏览 / 收藏、公开提示词、封面 `cover`、画廊锚点 `gallery_url`。

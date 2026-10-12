@@ -2,7 +2,7 @@
 
 [English](README.en.md) | [简体中文](README.md)
 
-Curated **Nano Banana 2.1** (`gemini-nano-banana-2.1`) image showcases from X. **Only cases with both a preview image and a public prompt** — **35 cases** across 5 categories.
+Curated **Nano Banana 2.1** (`gemini-nano-banana-2.1`) image showcases from X. **Only cases with both a preview image and a public prompt** — **43 cases** across 5 categories.
 
 **[🌐 Live gallery →](https://xianyu110.github.io/awesome-nano-banana-2.1/)**
 
@@ -10,7 +10,7 @@ Curated **Nano Banana 2.1** (`gemini-nano-banana-2.1`) image showcases from X. *
 
 - Original posts that clearly claim **Nano Banana 2.1** / `gemini-nano-banana-2.1` / Flow **beluga**.
 - Not the same as [awesome-nanobananapro-prompts](https://github.com/xianyu110/awesome-nanobananapro-prompts) (Pro).
-- **Requires both cover image + non-empty public prompt**; covers from `pbs.twimg.com`. Snapshot: 2026-10-09 21:07 (UTC+8).
+- **Requires both cover image + non-empty public prompt**; covers from `pbs.twimg.com`. Snapshot: 2026-10-12 12:00 (UTC+8).
 
 ## Categories
 
@@ -30,7 +30,7 @@ Curated **Nano Banana 2.1** (`gemini-nano-banana-2.1`) image showcases from X. *
 | Preview | Case | Author | Prompt |
 |---|---|---|---|
 | ![](https://pbs.twimg.com/media/HT5kIZwbUAE70wR.jpg) | [UGC bag photo vs GPT Image 2.5](https://x.com/modisulak/status/2107232476905291892) | [@modisulak](https://x.com/modisulak) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107232476905291892) |
-### Portrait & Character (13)
+### Portrait & Character (18)
 
 | Preview | Case | Author | Prompt |
 |---|---|---|---|
@@ -47,7 +47,12 @@ Curated **Nano Banana 2.1** (`gemini-nano-banana-2.1`) image showcases from X. *
 | ![](https://pbs.twimg.com/media/HUJjk5AWgAAs7hI.jpg) | [Flow lifestyle photo series, Japanese film snapshot](https://x.com/Tomw852/status/2108357829153132776) | [@Tomw852](https://x.com/Tomw852) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108357829153132776) |
 | ![](https://pbs.twimg.com/media/HUJZGgSbUAAmvp8.jpg) | [Extreme beauty macro close-up (author replies 1/2+2/2)](https://x.com/nb28511/status/2108345567810338821) | [@nb28511](https://x.com/nb28511) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108345567810338821) |
 | ![](https://pbs.twimg.com/media/HT91x6RWcAA48iD.jpg) | [Overhead street fashion JSON + negative](https://x.com/hardik_lut83675/status/2108332864999661910) | [@hardik_lut83675](https://x.com/hardik_lut83675) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108332864999661910) |
-### Text Design & Posters (6)
+| ![](https://pbs.twimg.com/media/HUUcV6QaQAA04oJ.jpg) | [Forest-green hoodie geometric fashion illustration](https://x.com/ChillaiKalan__/status/2109123213351632977) | [@ChillaiKalan__](https://x.com/ChillaiKalan__) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109123213351632977) |
+| ![](https://pbs.twimg.com/media/HUUxXPHaEAAz-jz.jpg) | [Platinum bob in cobalt circular architecture editorial](https://x.com/Emmma___0/status/2109146295252459682) | [@Emmma___0](https://x.com/Emmma___0) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109146295252459682) |
+| ![](https://pbs.twimg.com/media/HURn6L_acAADaAj.jpg) | [TWICE Nayeon gym studio portrait (prompt in reply)](https://x.com/alicekpop_ai/status/2108924882805514375) | [@alicekpop_ai](https://x.com/alicekpop_ai) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108924882805514375) |
+| ![](https://pbs.twimg.com/media/HUPUIOWbcAAkKmC.jpg) | [1990s vintage café fisheye mirror selfie](https://x.com/TheVirtualMuse/status/2108762311251116034) | [@TheVirtualMuse](https://x.com/TheVirtualMuse) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108762311251116034) |
+| ![](https://pbs.twimg.com/media/HUV4zPHacAAEGrC.jpg) | [Terracotta floral luxury fashion editorial](https://x.com/TheVirtualMuse/status/2109224903732089215) | [@TheVirtualMuse](https://x.com/TheVirtualMuse) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109224903732089215) |
+### Text Design & Posters (7)
 
 | Preview | Case | Author | Prompt |
 |---|---|---|---|
@@ -57,7 +62,8 @@ Curated **Nano Banana 2.1** (`gemini-nano-banana-2.1`) image showcases from X. *
 | ![](https://pbs.twimg.com/media/HT_piF0WgAA0V2k.jpg) | [Lilim Lily Super Famicom game poster](https://x.com/EvoLinkAi/status/2107659940936483064) | [@EvoLinkAi](https://x.com/EvoLinkAi) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107659940936483064) |
 | ![](https://pbs.twimg.com/media/HUAG5ZTWIAAport.jpg) | [Place “Nano Banana” in the leaf’s natural gaps](https://x.com/EvoLinkAi/status/2107692301518540985) | [@EvoLinkAi](https://x.com/EvoLinkAi) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107692301518540985) |
 | ![](https://pbs.twimg.com/media/HUBu8e5bAAA0Lyq.jpg) | [Minimal × maximal: Swiss gallery poster & mechanical exploded view](https://x.com/ProofOfVibe_HQ/status/2107808924871389588) | [@ProofOfVibe_HQ](https://x.com/ProofOfVibe_HQ) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107808924871389588) |
-### Other (first looks, launch, fun) (8)
+| ![](https://pbs.twimg.com/media/HUPiPJLbsAAKQ1l.jpg) | [Half-face portrait with vertical name letter fill](https://x.com/Emmma___0/status/2108777847800426542) | [@Emmma___0](https://x.com/Emmma___0) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108777847800426542) |
+### Other (first looks, launch, fun) (10)
 
 | Preview | Case | Author | Prompt |
 |---|---|---|---|
@@ -69,6 +75,8 @@ Curated **Nano Banana 2.1** (`gemini-nano-banana-2.1`) image showcases from X. *
 | ![](https://pbs.twimg.com/media/HT-il-wXMAAbvXw.jpg) | [Gentle Bigfoot with a tiny yellow bird, storybook forest](https://x.com/heathergreen/status/2107954121550750088) | [@heathergreen](https://x.com/heathergreen) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2107954121550750088) |
 | ![](https://pbs.twimg.com/media/HUHzrtLWcAAOxnq.jpg) | [80s blonde witch, 35mm fantasy film scene](https://x.com/nonameoasis/status/2108234166114341071) | [@nonameoasis](https://x.com/nonameoasis) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108234166114341071) |
 | ![](https://pbs.twimg.com/media/HUEqVhHW0AABTR7.jpg) | [2x2 silhouette illusion grid via line deformation](https://x.com/Gdgtify/status/2108231697171169618) | [@Gdgtify](https://x.com/Gdgtify) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108231697171169618) |
+| ![](https://pbs.twimg.com/media/HUOLB2OWEAAi4VR.jpg) | [Recreate as newspaper-parts collage](https://x.com/aimikoda/status/2108682052665290854) | [@aimikoda](https://x.com/aimikoda) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2108682052665290854) |
+| ![](https://pbs.twimg.com/media/HUWzZbdbkAA7WGS.jpg) | [Cowboy on black horse under gilded cumulus](https://x.com/im_shahid7/status/2109289268107776324) | [@im_shahid7](https://x.com/im_shahid7) | [prompt](https://xianyu110.github.io/awesome-nano-banana-2.1/#2109289268107776324) |
 ## Community
 
 This project recognizes and supports the [LINUX DO](https://linux.do) community.
